@@ -33,3 +33,8 @@ Focused on **AI-Assisted Development (Vibe Coding)**, **RAG/LLM Workflows**, **Q
 - **AWS Academy Graduate** – Cloud Developing
 - **NPTEL Certification**
 - **IELTS Academic:** Overall Band 6.5 (CEFR B2)
+
+---
+Feel free to explore my projects and connect!
+
+You can get my Resume [here](https://drive.google.com/file/d/1p8Ng7v4cexzvAiVDcWu3di3DsYNPrKHi/view?usp=sharing).
