@@ -1,4 +1,4 @@
-# Hi, I'm Dhruv Joshi 👋
+# Hi, I'm Dhruv Joshi 👋🏻
 
 **B.Tech CSE Graduate (2026)** | **Ex-Research Intern at SAC-ISRO**  
 Focused on **AI-Assisted Development (Vibe Coding)**, **RAG/LLM Workflows**, **QA & Testing**, and **UI/UX Design**.
